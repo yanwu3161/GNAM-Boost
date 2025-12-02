@@ -2,8 +2,7 @@
 GNAM-Boost シミュレーション — ブラジル SIVEP-Gripe 入院死亡リスク予測
 
 ## 概要 / Overview
-本リポジトリは、論文の Simulation 章をそのまま再現できるノートブック一式です。データの読み込み・前処理、分層サンプリング、ベースライン（Logistic / XGBoost）、GNAM、GNAM-Boost の学習と確率校正、評価、図表作成までを含みます。  
-This repository reproduces the Simulation section of our study: data import/cleaning, stratified splitting, baselines (Logistic/XGBoost), GNAM, GNAM-Boost training with probability calibration, evaluation, and figure generation.
+本リポジトリは、データの読み込み・前処理、分層サンプリング、ベースライン（Logistic / XGBoost）、GNAM、GNAM-Boost の学習と確率校正、評価、図表作成までを含みます。  
 
 ---
 
